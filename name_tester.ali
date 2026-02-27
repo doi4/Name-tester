@@ -1,0 +1,80 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnata
+P SS ZX
+
+RN
+RV NO_IO
+RV NO_SECONDARY_STACK
+RV NO_DYNAMIC_SIZED_OBJECTS
+
+U name_tester%b		name_tester.adb		25b84be4 NE OO SU IL
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+D ada.ads		20240801081713 76789da1 ada%s
+D a-assert.ads		20240801081713 ba465f5c ada.assertions%s
+D a-except.ads		20240801081713 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20240801081713 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240801081713 119b8fb3 ada.streams%s
+D a-string.ads		20240801081713 90ac6797 ada.strings%s
+D a-sttebu.ads		20240801081713 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240801081713 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240801081713 9eaa38c6 ada.tags%s
+D a-textio.ads		20240801081713 34ef47de ada.text_io%s
+D a-unccon.ads		20240801081713 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20240801081713 9111f9c1 interfaces%s
+D i-cstrea.ads		20240801081713 ffd01b9d interfaces.c_streams%s
+D name_tester.adb	20260220204136 11570c3a name_tester%b
+D system.ads		20240801081714 14286b0f system%s
+D s-assert.ads		20240801081713 9c4520c7 system.assertions%s
+D s-conca5.ads		20240801081713 4099d1db system.concat_5%s
+D s-crtl.ads		20240801081713 beb39b9e system.crtl%s
+D s-exctab.ads		20240801081713 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240801081713 dc5161d4 system.file_control_block%s
+D s-parame.ads		20240909132153 a1aeab5c system.parameters%s
+D s-putima.ads		20240801081713 17291fe4 system.put_images%s
+D s-secsta.ads		20240801081713 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240801081713 df77073e system.soft_links%s
+D s-stache.ads		20240801081713 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240801081713 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240801081713 ccded4e8 system.storage_elements%s
+D s-traent.ads		20240801081713 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240801081713 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20240801081714 d9032363 system.wch_con%s
+G a e
+G c Z b b [name_tester standard 9 11 none]
+X 1 ada.ads
+16K9*Ada 20e8 14|7r6 7r23
+X 10 a-textio.ads
+58K13*Text_IO 785e16 14|7w10 7r27
+284U14*New_Line 14|97s16 98s30
+515U14*Put 14|84s7 98s4
+X 14 name_tester.adb
+9U11*name_tester 9b11 100l5 100t16
+11i1 NAME_SIZE{integer} 15r34 16r34 17r34
+13R9 Name 18e17 20r12 33r34 48r35 53r36 58r34 70r38 82r32
+15a10 MyFirst{string} 35m18 50r22 72r22
+16a10 MyMiddle{string} 36m18 55r22 72r46
+17a10 MyLast{string} 37m18 60r22 72r71
+20r4 aName{13R9} 89m9 91r28 92r29 93r27 94r31 97r8
+33U14 Init 33b14 33<20 33>40 33>47 33>55 38l11 38t15 89s4
+33r20 TheName{13R9} 35m10 36m10 37m10
+33a40 First{string} 35r30
+33a47 Middle{string} 36r30
+33a55 Last{string} 37r30
+48V13 getFirst{string} 48b13 48>22 51l8 51t16 91s19
+48r22 TheName{13R9} 50r14
+53V13 getMiddle{string} 53b13 53>23 56l8 56t17 92s19
+53r23 TheName{13R9} 55r14
+58V13 getLast{string} 58b13 58>21 61l8 61t15 93s19
+58r21 TheName{13R9} 60r14
+70V12 getFullName{string} 70b12 70>25 73l8 73t19 84s11 94s19
+70r25 TheName{13R9} 72r14 72r38 72r63
+82U14 Put 82b14 82>19 85l8 85t11 97s4
+82r19 TheName{13R9} 84r24
+
